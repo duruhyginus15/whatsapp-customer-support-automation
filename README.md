@@ -46,4 +46,4 @@ Emmanuel Chibuike Duru
 Junior AI Automation Developer
 ## Workflow Screenshot
 
-![WhatsApp Customer Support Automation Workflow](whatsapp-customer-support-workflow.png)
+![WhatsApp Customer Support Automation Workflow](whatsapp-customer-support-workflow.png.png)
