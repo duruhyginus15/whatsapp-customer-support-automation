@@ -42,7 +42,7 @@ To improve customer support efficiency, reduce repetitive manual tasks and provi
 
 Developer
 
-Emmanuel Chibuike Duru
+**Emmanuel Chibuike Duru**
 Junior AI Automation Developer
 ## Workflow Screenshot
 
