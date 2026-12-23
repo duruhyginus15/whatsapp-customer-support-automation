@@ -44,6 +44,16 @@ Developer
 
 **Emmanuel Chibuike Duru**
 Junior AI Automation Developer
+## Project Architecture
+
+The system connects multiple services through n8n:
+
+- *Twilio:* Receives incoming WhatsApp messages.
+- *n8n:* Coordinates the automation workflow and processes customer messages.
+- *AI Agent:* Understands customer enquiries and generates responses.
+- *Pinecone:* Retrieves relevant information from the knowledge base.
+- *Telegram:* Enables human support escalation and owner notifications.
+- *Google Sheets:* Stores customer interaction records.
 ## Workflow Screenshot
 
 ![WhatsApp Customer Support Automation Workflow](whatsapp-customer-support-workflow.png.png)
